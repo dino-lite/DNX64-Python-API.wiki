@@ -15,7 +15,7 @@
 | [1]   | FLC  | Read | 1 = Supported, 0 = Not supported |
 | [0]   | AXI  | Read | 1 = Supported, 0 = Not supported |
 
-### Video Index of [Get/Set]VideoProcAmp()
+### Video Property Index of [Get/Set]VideoProcAmp()
 
 | Value | Parameter             |
 | ----- | --------------------- |
